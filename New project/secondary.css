@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+header {
+    padding: 16px 24px;
+}
+
+.sas {
+    align-items: center;
+    width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 40px;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+}
+
+.box {
+    width: 1000px;
+    height: 350px;
+    gap: 30px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.m {
+    align-items: center;
+    width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    padding-top: 60px;
+}
+
+.bb {
+    background-image: url("SL-011719-17920-65.jpg");
+    background-position: center;
+    background-size: cover;
+    height: 1200px;
+}
+
+.n {
+    background-color: rgb(255, 255, 255);
+    height: 700px;
+    width: 300px;
+}
+
+.mm {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 60px;
+    gap: 20px;
+}
+
+.n img {
+    width: 300px;
+    height: 300px;
+}
+
+.n h1 {
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.n p {
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.n nav {
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+/* Back to home — синяя underline */
+.btn-home {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 22px;
+    background: #ffffff;
+    border: 0.5px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #111111 !important;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    position: relative;
+}
+
+.btn-home::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #378ADD;
+    border-radius: 0 0 8px 8px;
+    transform: scaleX(0);
+    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-home:hover::after {
+    transform: scaleX(1);
+}
+
+.btn-home:hover {
+    transform: translateY(-1px);
+    border-color: #c0c0c0;
+}
+
+.btn-home i {
+    color: #378ADD;
+    font-size: 18px;
+    transition: transform 0.2s ease;
+}
+
+.btn-home:hover i {
+    transform: rotate(-12deg) scale(1.1);
+}
+
+/* Learn More — outlined тёмная */
+.btn-learnmore {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 20px;
+    background: transparent;
+    border: 1.5px solid #111;
+    border-radius: 100px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #111 !important;
+    text-decoration: none;
+    cursor: pointer;
+    transition: all 0.25s;
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-learnmore::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: #111;
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: 0;
+}
+
+.btn-learnmore:hover::before {
+    transform: scaleX(1);
+}
+
+.btn-learnmore:hover {
+    color: white !important;
+}
+
+.btn-learnmore span,
+.btn-learnmore i {
+    position: relative;
+    z-index: 1;
+    transition: color 0.25s;
+    font-size: 15px;
+}

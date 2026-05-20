@@ -1,0 +1,147 @@
+body {
+    height: 98.5vh;
+    background: linear-gradient(to bottom, #000000, #010130);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.simple {
+    color: white;
+    margin: 0 auto;
+    text-align: center;
+    width: 500px;
+    margin-top: 20px;
+}
+
+.simple p {
+    opacity: 0.5;
+}
+
+.boxlar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    margin-top: 150px;
+}
+
+.box {
+    width: 400px;
+    height: 700px;
+    color: black;
+    gap: 10px;
+    background: linear-gradient(to bottom, #7c95ad, rgb(150, 186, 186));
+}
+
+.box button {
+    width: 370px;
+    height: 50px;
+    background-color: blue;
+    border: none;
+    color: white;
+}
+
+span {
+    color: rgba(10, 10, 10, 0.247);
+}
+
+.boxx {
+    margin-top: 80px;
+    margin-left: 10px;
+    font-size: larger;
+}
+
+.pre {
+    background-color: blue;
+    color: white;
+    width: 1000px;
+    justify-content: space-between;
+    display: flex;
+    height: 200px;
+    align-items: center;
+}
+
+.pre input {
+    height: 40px;
+    margin-right: 30px;
+    border: none;
+    width: 220px;
+}
+
+.pree {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+footer {
+    height: 120px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    color: gray;
+    justify-content: space-around;
+    background-color: #010131f0;
+}
+
+footer a {
+    text-decoration: none;
+    color: gray;
+}
+
+header {
+    padding: 16px 24px;
+}
+
+.btn-home {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 22px;
+    background: #ffffff;
+    border: 0.5px solid #e0e0e0;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #111111 !important;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 0.2s ease, border-color 0.2s ease;
+    position: relative;
+}
+
+.btn-home::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    right: 0;
+    height: 2px;
+    background: #378ADD;
+    border-radius: 0 0 8px 8px;
+    transform: scaleX(0);
+    transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-home:hover::after {
+    transform: scaleX(1);
+}
+
+.btn-home:hover {
+    transform: translateY(-1px);
+    border-color: #c0c0c0;
+}
+
+.btn-home i {
+    color: #378ADD;
+    font-size: 18px;
+    transition: transform 0.2s ease;
+}
+
+.btn-home:hover i {
+    transform: rotate(-12deg) scale(1.1);
+}
